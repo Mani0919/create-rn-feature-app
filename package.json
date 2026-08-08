@@ -1,0 +1,16 @@
+{
+  "name": "create-rn-feature-app",
+  "version": "1.0.0",
+  "description": "Create an Expo Router app with a scalable feature-based React Native architecture.",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": { "create-rn-feature-app": "./bin/index.js" },
+  "files": ["bin", "lib", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["expo", "react-native", "expo-router", "nativewind", "starter", "cli"],
+  "scripts": { "test": "node --test test/**/*.test.js", "prepublishOnly": "npm test" },
+  "repository": { "type": "git", "url": "git+https://github.com/your-org/create-rn-feature-app.git" },
+  "bugs": { "url": "https://github.com/your-org/create-rn-feature-app/issues" },
+  "homepage": "https://github.com/your-org/create-rn-feature-app#readme",
+  "dependencies": { "fs-extra": "^11.4.0", "inquirer": "^8.2.6" }
+}
