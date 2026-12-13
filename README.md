@@ -1,28 +1,48 @@
-# create-rn-feature-app
+<p align="center">
+  <img src="https://img.shields.io/badge/Expo_Router-000020?style=for-the-badge&logo=expo&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" />
+</p>
 
-Create an Expo Router TypeScript application with a practical, feature-based architecture.
+<h1 align="center">create-rn-feature-app</h1>
+<p align="center"><b>Generate an Expo Router + TypeScript app with a practical, feature-based architecture.</b></p>
+
+---
+
+## Quick start
 
 ```bash
 npx create-rn-feature-app my-app
 ```
 
-The CLI creates the Expo app, asks which optional integrations to include, then writes `src/app`, core services, stores, reusable UI, aliases, environment files, and example auth/home screens.
+The CLI creates the Expo app, asks which optional integrations you want, then writes a structured `src/app`, core services, stores, reusable UI, path aliases, environment files and example auth/home screens.
 
-Expo's own interactive setup runs during generation, so you can choose from the SDK/template options it presents (for example SDK 54, 55, or 56 when available). The CLI prints four explicit stages: Expo creation, native dependency installation, JavaScript dependency installation, and architecture generation.
+Expo's own interactive setup runs during generation, so you choose the SDK/template it offers. The CLI reports four explicit stages:
 
-Every generated TypeScript and configuration file is formatted automatically with Prettier. The generated app includes `prettier.config.cjs`, so later changes can use `npx prettier --write .`.
+1. Expo creation
+2. Native dependency installation
+3. JavaScript dependency installation
+4. Architecture generation
 
-The generator explicitly runs `npx expo install babel-preset-expo --dev` to keep the Babel preset aligned with the chosen Expo SDK.
+Every generated TypeScript and config file is auto-formatted with **Prettier** (a `prettier.config.cjs` is included, so later you can run `npx prettier --write .`).
 
-When NativeWind is selected, the generator uses the NativeWind v4-compatible Babel preset configuration and installs `nativewind@^4.1.23` with `tailwindcss@^3.4.17`.
+---
 
-## Included foundations
+## 🧩 Included foundations
 
-- Expo Router with routes in `src/app`
-- Axios, AsyncStorage, environment configuration, feature folders, Zustand stores
-- Optional NativeWind, TanStack Query, and a required choice of React Hook Form + Zod or Formik + Yup; plus Haptics, SVG imports, NetInfo offline UI, and Secure Store
+- **Expo Router** with routes in `src/app`
+- **Axios** HTTP client + **AsyncStorage** + environment configuration
+- **Feature folders** and **Zustand** stores
+- **Reusable UI** components
+- Optional **NativeWind**, **TanStack Query**
+- Required choice of **React Hook Form + Zod** or **Formik + Yup**
+- Optional **Haptics**, **SVG imports**, **NetInfo** offline UI and **Secure Store**
+- Path aliases + formatting out of the box
 
-## Development
+---
+
+## 🛠 Development
 
 ```bash
 npm install
@@ -30,14 +50,19 @@ npm link
 create-rn-feature-app example-app
 ```
 
-## Publishing
+## 📦 Publishing
 
-Update the repository metadata and version in `package.json`, then run:
+Update the repository metadata and version in `package.json`, then:
 
 ```bash
 npm login
 npm publish --access public
 ```
 
-`prepublishOnly` runs the package test command before publishing. Add release notes and use `npm version patch|minor|major` for subsequent releases.
-# create-rn-feature-app
+`prepublishOnly` runs the package test command before publishing. Use `npm version patch|minor|major` for releases and add release notes.
+
+---
+
+## 📄 License
+
+MIT
